@@ -380,8 +380,8 @@ async def main():
         ping_timeout=20
     ):
 
-        await console()
-
+        # await console()#启用终端
+        await asyncio.Future()#不使用终端，自动接收
 
 if __name__ == "__main__":
 
