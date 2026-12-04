@@ -12,3 +12,28 @@
 |threading timer|[Threading timer版目录](./Threading_timer版本)|
 |sleep|[sleep版目录](./sleep版本)|
 |async|[async版目录](./async版ServerToClient通信机制(含业务))|
+
+**Repository结构**
+```InternetProgramProject/
+├── Threading_timer版本
+│   ├── client_ws.py
+│   └── server_ws.py 
+├── sleep版本
+│   ├── client.py
+|   └── server.py
+├── async版ServerToClient通信机制(含业务)
+|   ├── Dockerfile
+|   ├── server.py
+|   ├── client.py
+|   └── requirements.txt
+└── 项目报告
+|	├── python实现客户端与服务端可达性判断(含代码).docx
+|	├── 可复用云边端框架系统测试报告.docx
+|	├── 可复用云边端框架系统概要设计报告.docx
+|	├── 可复用云边端框架系统过程记录.docx
+|	├── 可复用云边端框架系统开发计划.docx
+|	├── 可复用云边端框架系统详细设计报告.docx
+|	├── 可复用云边端框架系统需求分析报告.docx
+|	└── 项目答辩.pptx
+└── README.md
+```
