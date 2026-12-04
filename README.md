@@ -12,3 +12,18 @@
 |threading timer|[Threading timer版目录](./Threading_timer版本)|
 |sleep|[sleep版目录](./sleep版本)|
 |async|[async版目录](./async版ServerToClient通信机制(含业务))|
+
+**Repository结构**
+├── README.md
+├── Threading_timer版本
+│   ├── client_ws.py
+│   └── server_ws.py 
+├── sleep版本
+│   ├── client.py
+|   └── server.py
+├── async版ServerToClient通信机制()
+|   ├── Dockerfile
+|   ├── server.py
+|   ├── client.py
+|   └── requirements.txt
+└── 可复用云边端框架系统测试报告.docx
